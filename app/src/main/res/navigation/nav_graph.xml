@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/navigation_home">
+
+    <fragment
+        android:id="@+id/navigation_home"
+        android:name="ru.shop.ober.feature.home.HomeFragment"
+        android:label="Главная"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/navigation_catalog"
+        android:name="ru.shop.ober.feature.catalog.CatalogFragment"
+        android:label="Каталог"
+        tools:layout="@layout/fragment_catalog" />
+
+    <fragment
+        android:id="@+id/navigation_favorites"
+        android:name="ru.shop.ober.feature.favorites.FavoritesFragment"
+        android:label="Избранное"
+        tools:layout="@layout/fragment_favorites" />
+
+    <fragment
+        android:id="@+id/navigation_cart"
+        android:name="ru.shop.ober.feature.cart.CartFragment"
+        android:label="Корзина"
+        tools:layout="@layout/fragment_cart" />
+
+    <fragment
+        android:id="@+id/navigation_auth"
+        android:name="ru.shop.ober.feature.auth.AuthFragment"
+        android:label="Войти"
+        tools:layout="@layout/fragment_auth" />
+
+</navigation> 
